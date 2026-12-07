@@ -1,5 +1,17 @@
 {
   "name": "月狐启程 社区分享",
   "updated": "2026-12-07",
-  "items": []
+  "items": [
+    {
+      "name": "sodium-fabric-0.6.13.jar",
+      "cn": "钠（Sodium）",
+      "kind": "mods",
+      "ver": "26.2",
+      "from": "星月狐",
+      "time": "2026-12-07 21:58",
+      "size": 1835000,
+      "url": "",
+      "desc": "把渲染压力压下去，帧数明显变高。放 mods 里就行，和 Iris 光影一起用不冲突。"
+    }
+  ]
 }
